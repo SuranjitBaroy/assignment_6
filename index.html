@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigiTools - Supercharge Your Digital Workflow</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.10.1/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            primary: '#6C2AF7', // Exact purple from image
+            secondary: '#111827', // Dark color for text
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-secondary bg-white">
+
+  <div class="navbar bg-white px-5 md:px-10 lg:px-20 border-b border-gray-100">
+    <div class="flex-1">
+      <a class="text-xl font-bold text-primary">DigiTools</a>
+    </div>
+    <div class="flex-none hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 font-medium text-gray-700 gap-2">
+        <li><a>Product</a></li>
+        <li><a>Pricing</a></li>
+        <li><a>Tools</a></li>
+        <li><a>Resources</a></li>
+        <li><a>Help</a></li>
+      </ul>
+    </div>
+    <div class="flex-none gap-3 ml-4">
+      <a class="btn btn-ghost font-medium text-gray-700">Login</a>
+      <a class="btn btn-primary bg-primary text-white border-none px-6">Get Started</a>
+    </div>
+  </div>
+
+  <div class="hero min-h-[80vh] bg-white px-5 md:px-10 lg:px-20 py-16">
+    <div class="hero-content flex-col lg:flex-row-reverse items-center gap-12 lg:gap-20 p-0">
+      <div class="w-full lg:w-1/2">
+        <img src="assets/banner.png" class="w-full rounded-xl" alt="Digital Workflow Visualization" />
+      </div>
+      <div class="w-full lg:w-1/2">
+        <div class="badge bg-purple-100 text-primary border-none font-semibold mb-3 p-3 text-sm">✦ Supercharge Digital Ecosystem</div>
+        <h1 class="text-5xl md:text-6xl font-extrabold text-secondary leading-tight mb-6">
+          Supercharge Your <br/> <span class="text-primary">Digital Workflow</span>
+        </h1>
+        <p class="text-lg text-gray-600 mb-10 max-w-lg leading-relaxed">Optimize your business with our all-in-one platform, designed for modern teams who want to maximize productivity.</p>
+        <div class="flex gap-4">
+          <button class="btn btn-primary bg-primary text-white border-none px-10 btn-lg text-base">Quick Start</button>
+          <button class="btn btn-outline border-primary text-primary px-10 btn-lg text-base">Watch Demo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-primary text-white py-14 px-5 md:px-10 lg:px-20">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+      <div class="flex flex-col items-center">
+        <div class="text-5xl font-extrabold mb-1">50K+</div>
+        <div class="text-lg font-medium text-purple-100">Active Users</div>
+      </div>
+      <div class="flex flex-col items-center">
+        <div class="text-5xl font-extrabold mb-1">200+</div>
+        <div class="text-lg font-medium text-purple-100">Premium Tools</div>
+      </div>
+      <div class="flex flex-col items-center">
+        <div class="text-5xl font-extrabold mb-1">4.9</div>
+        <div class="text-lg font-medium text-purple-100">Rating</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-24 bg-gray-50 px-5 md:px-10 lg:px-20 text-center">
+    <h2 class="text-4xl md:text-5xl font-extrabold text-secondary mb-3">Premium Digital Tools</h2>
+    <p class="text-lg text-gray-600 mb-16 max-w-xl mx-auto">Explore our range of powerful tools designed to simplify and enhance your digital workflows.</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+      <div class="card bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+        <div class="flex justify-between items-start mb-5">
+          <div class="p-3 bg-yellow-100 rounded-lg text-2xl">⚡</div>
+          <div class="badge badge-warning text-sm font-semibold p-3">Bestseller</div>
+        </div>
+        <h3 class="text-xl font-bold mb-3 text-secondary">AI Writing Pro</h3>
+        <p class="text-gray-600 text-sm mb-6 flex-grow">Generate high-quality marketing copy and blog posts in seconds with advanced AI models.</p>
+        <div class="flex items-baseline gap-1 mb-6">
+          <span class="text-3xl font-extrabold text-secondary">$9</span><span class="text-gray-400 font-medium">/mo</span>
+        </div>
+        <button class="btn btn-block btn-primary bg-primary text-white border-none rounded-lg">Buy Tool</button>
+      </div>
+
+      <div class="card bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+        <div class="flex justify-between items-start mb-5">
+          <div class="p-3 bg-blue-100 rounded-lg text-2xl">🌐</div>
+          <div class="badge badge-info text-white text-sm font-semibold p-3">Cloud</div>
+        </div>
+        <h3 class="text-xl font-bold mb-3 text-secondary">Cloud Analytics Suite</h3>
+        <p class="text-gray-600 text-sm mb-6 flex-grow">Unlock powerful insights into your data with real-time cloud-based analytics dashboards.</p>
+        <div class="flex items-baseline gap-1 mb-6">
+          <span class="text-3xl font-extrabold text-secondary">$15</span><span class="text-gray-400 font-medium">/mo</span>
+        </div>
+        <button class="btn btn-block btn-primary bg-primary text-white border-none rounded-lg">Buy Tool</button>
+      </div>
+
+      <div class="card bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+        <div class="flex justify-between items-start mb-5">
+          <div class="p-3 bg-green-100 rounded-lg text-2xl">🤖</div>
+          <div class="badge badge-success text-white text-sm font-semibold p-3">Workflow</div>
+        </div>
+        <h3 class="text-xl font-bold mb-3 text-secondary">Task Automation Bot</h3>
+        <p class="text-gray-600 text-sm mb-6 flex-grow">Connect your favorite apps and automate repetitive tasks without writing a single line of code.</p>
+        <div class="flex items-baseline gap-1 mb-6">
+          <span class="text-3xl font-extrabold text-secondary">$19</span><span class="text-gray-400 font-medium">/mo</span>
+        </div>
+        <button class="btn btn-block btn-primary bg-primary text-white border-none rounded-lg">Buy Tool</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-24 bg-white px-5 md:px-10 lg:px-20 text-center">
+    <h2 class="text-4xl md:text-5xl font-extrabold text-secondary mb-3">Get Started in 3 Steps</h2>
+    <p class="text-lg text-gray-600 mb-16 max-w-xl mx-auto">Our streamlined process makes it easy for you to unlock the full potential of your digital ecosystem.</p>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div class="flex flex-col items-center">
+        <div class="w-20 h-20 rounded-full bg-purple-100 flex items-center justify-center text-primary text-4xl mb-6 font-bold relative">
+          1
+          <div class="w-12 h-12 rounded-full border-4 border-dashed border-primary absolute -bottom-2 -right-2"></div>
+        </div>
+        <h3 class="text-2xl font-bold text-secondary mb-2">Create Account</h3>
+        <p class="text-gray-600">Sign up and configure your profile.</p>
+      </div>
+      <div class="flex flex-col items-center">
+        <div class="w-20 h-20 rounded-full bg-purple-100 flex items-center justify-center text-primary text-4xl mb-6 font-bold relative">
+          2
+          <div class="w-12 h-12 rounded-full border-4 border-dashed border-primary absolute -bottom-2 -right-2"></div>
+        </div>
+        <h3 class="text-2xl font-bold text-secondary mb-2">Select Tools</h3>
+        <p class="text-gray-600">Browse and activate your tools.</p>
+      </div>
+      <div class="flex flex-col items-center">
+        <div class="w-20 h-20 rounded-full bg-purple-100 flex items-center justify-center text-primary text-4xl mb-6 font-bold relative">
+          3
+          <div class="w-12 h-12 rounded-full border-4 border-dashed border-primary absolute -bottom-2 -right-2"></div>
+        </div>
+        <h3 class="text-2xl font-bold text-secondary mb-2">Maximize Output</h3>
+        <p class="text-gray-600">Integrate, automate and grow.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-24 bg-gray-50 px-5 md:px-10 lg:px-20 text-center">
+    <h2 class="text-4xl md:text-5xl font-extrabold text-secondary mb-3">Simple, Transparent Pricing</h2>
+    <p class="text-lg text-gray-600 mb-16 max-w-xl mx-auto">Choose the plan that best fits your team's needs and budget. No hidden fees.</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left items-stretch">
+      <div class="card bg-white p-10 rounded-2xl shadow-sm border border-gray-100 flex flex-col">
+        <h3 class="text-xl font-bold mb-2 text-secondary">Starter</h3>
+        <p class="text-gray-500 mb-6 font-medium">For small teams.</p>
+        <div class="flex items-baseline gap-1 mb-8">
+          <span class="text-5xl font-extrabold text-secondary">$0</span><span class="text-gray-400 font-medium">/mo</span>
+        </div>
+        <ul class="space-y-4 mb-10 flex-grow text-gray-700">
+          <li class="flex items-center gap-3">✅ 5 Basic Tools</li>
+          <li class="flex items-center gap-3">✅ Email Support</li>
+          <li class="flex items-center gap-3">✅ 1 User Seat</li>
+        </ul>
+        <button class="btn btn-block btn-outline border-primary text-primary px-10 rounded-lg">Get Started</button>
+      </div>
+
+      <div class="card bg-primary p-10 rounded-2xl shadow-2xl relative text-white scale-105 flex flex-col">
+        <div class="badge badge-warning absolute -top-4 left-1/2 -translate-x-1/2 px-6 py-4 font-bold rounded-full text-xs">Recommended</div>
+        <h3 class="text-xl font-bold mb-2">Professional</h3>
+        <p class="text-purple-100 mb-6 font-medium">For growing businesses.</p>
+        <div class="flex items-baseline gap-1 mb-8">
+          <span class="text-5xl font-extrabold">$29</span><span class="text-purple-100 font-medium">/mo</span>
+        </div>
+        <ul class="space-y-4 mb-10 flex-grow">
+          <li class="flex items-center gap-3">✨ Unlimited Tools</li>
+          <li class="flex items-center gap-3">✨ VIP Support</li>
+          <li class="flex items-center gap-3">✨ Team Collaboration</li>
+          <li class="flex items-center gap-3">✨ Advanced Reporting</li>
+        </ul>
+        <button class="btn btn-block bg-white text-primary border-none rounded-lg hover:bg-gray-100">Upgrade to Pro</button>
+      </div>
+
+      <div class="card bg-white p-10 rounded-2xl shadow-sm border border-gray-100 flex flex-col">
+        <h3 class="text-xl font-bold mb-2 text-secondary">Enterprise</h3>
+        <p class="text-gray-500 mb-6 font-medium">For large corporations.</p>
+        <div class="flex items-baseline gap-1 mb-8">
+          <span class="text-5xl font-extrabold text-secondary">$199</span><span class="text-gray-400 font-medium">/mo</span>
+        </div>
+        <ul class="space-y-4 mb-10 flex-grow text-gray-700">
+          <li class="flex items-center gap-3">✅ Customizable Tools</li>
+          <li class="flex items-center gap-3">✅ Dedicated Manager</li>
+          <li class="flex items-center gap-3">✅ On-site Training</li>
+        </ul>
+        <button class="btn btn-block btn-outline border-primary text-primary px-10 rounded-lg">Contact Sales</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-primary text-white py-16 px-5 md:px-10 lg:px-20 text-center">
+    <h2 class="text-4xl md:text-5xl font-extrabold mb-5">Ready to Transform Your Workflow?</h2>
+    <p class="text-lg text-purple-100 mb-10 max-w-lg mx-auto">Join thousands of teams already optimizing their productivity with DigiTools.</p>
+    <div class="flex gap-4 justify-center">
+      <button class="btn btn-white bg-white text-primary border-none px-10 btn-lg text-base hover:bg-gray-100">Get Started Now</button>
+      <button class="btn btn-outline border-white text-white px-10 btn-lg text-base">Book a Demo</button>
+    </div>
+  </div>
+
+  <footer class="footer p-20 bg-gray-900 text-gray-300 lg:px-20 border-t border-gray-800">
+    <div>
+      <h2 class="text-2xl font-bold text-primary mb-3">DigiTools</h2>
+      <p class="max-w-xs">Maximize productivity and streamline operations with your unified digital workspace.</p>
+    </div>
+    <div>
+      <header class="footer-title text-white">Product</header> 
+      <a class="link link-hover">Features</a>
+      <a class="link link-hover">Pricing</a>
+      <a class="link link-hover">Tools</a>
+      <a class="link link-hover">Support</a>
+    </div> 
+    <div>
+      <header class="footer-title text-white">Company</header> 
+      <a class="link link-hover">About us</a>
+      <a class="link link-hover">Contact</a>
+      <a class="link link-hover">Jobs</a>
+      <a class="link link-hover">Press kit</a>
+    </div> 
+    <div>
+      <header class="footer-title text-white">Legal</header> 
+      <a class="link link-hover">Terms of use</a>
+      <a class="link link-hover">Privacy policy</a>
+      <a class="link link-hover">Cookie policy</a>
+    </div>
+  </footer>
+  
+  <footer class="footer px-20 py-6 border-t bg-gray-950 text-gray-400 border-gray-800 lg:px-20">
+    <div class="items-center grid-flow-col">
+      <p>© 2024 DigiTools Inc. All Rights Reserved.</p>
+    </div> 
+    <div class="md:place-self-center md:justify-self-end">
+      <div class="grid grid-flow-col gap-4">
+        <a>Social</a><a>Social</a><a>Social</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
